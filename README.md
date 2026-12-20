@@ -49,31 +49,31 @@ The workflow uses Google Forms, Google Sheets, Google Drive and Make.com to orga
 
 ### 1. Employee Onboarding Form – Part 1
 
-![Employee Onboarding Form 1](screenshots/01-employee-onboarding-form-1.png)
+![Employee Onboarding Form 1](Employee%20Onboarding%20Form%201.png)
 
 ### 2. Employee Onboarding Form – Part 2
 
-![Employee Onboarding Form 2](screenshots/02-employee-onboarding-form-2.png)
+![Employee Onboarding Form 2](Employee%20Onboarding%20Form%202.png)
 
 ### 3. Make.com Automation Workflow
 
-![Make Automation Workflow](screenshots/03-make-automation-workflow.png)
+![Make Automation Workflow](Make%20Automation%20Workflow.png)
 
 ### 4. Employee Onboarding – Google Drive
 
-![Employee Onboarding Google Drive](screenshots/04-employee-google-drive.png)
+![Employee Onboarding Google Drive](Employee%20Onboarding%20Google%20Drive.png)
 
 ### 5. Employee Submissions – Google Sheets
 
-![Employee Submissions](screenshots/05-employee-submissions.png)
+![Employee Submissions](Employee%20Submissions.png)
 
 ### 6. Employee Onboarding Tasks
 
-![Employee Onboarding Tasks](screenshots/06-onboarding-tasks.png)
+![Employee Onboarding Tasks](Employee%20Onboarding%20Tasks.png)
 
 ### 7. Onboarding Task Templates
 
-![Onboarding Task Templates](screenshots/07-onboarding-task-templates.png)
+![Onboarding Task Templates](Onboarding%20Task%20Templates.png)
 
 ## Project Outcome
 
